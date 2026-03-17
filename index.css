@@ -10,3 +10,55 @@ body{
     background-color: #fdf6ec;
     color: #1c1c1c
 }
+
+/* NAVBAR */
+.navbar{
+    background-color: #c75b2a;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+.logo{
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
+}
+.hamburger{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 36px;
+    height: 36px;
+    padding: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.hamburger span{
+    display: block;
+    height: 2px;
+    width: 100%;
+    background-color: #ffffff;
+}
+.navbar-actions{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.icon-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #ffffff;
+    border-radius: 50%;
+}
