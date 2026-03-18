@@ -1,13 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CamEats</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
-   
+
+    <!-- OVERLAY MENU -->
+     <div class="overlay" id="overlay">
+        <div class="overlay-header">
+            <button class="close-btn" id="closeBtn" aria-label="Close menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="logo">CamEats</span>
+        </div>
+        <div class="search-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput" placeholder="Search recipes, ingredients..."/>
+        </div>
+        <nav class="overlay-nav">
+            <a href="#" class="nav-link active">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+            <a href="#" class="nav-link">
+                <i class="fa-regular fa-heart"></i>
+                Saved recipes
+            </a>
+            <a href="#" class="nav-link">
+                <i class="fa-regular fa-user"></i>
+                My profile
+            </a>
+        </nav>
+        <hr class="divider" />
+        <div class="menu-group">
+            <p>Categories</p>
+            <a href="#" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon orange">
+                        <i class="fa-solid fa-bowl-food"></i>
+                    </span>
+                    Soups
+                </span>
+                <span class="count">23</span>
+            </a>
+            <a href="#" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon orange">
+                        <i class="fa-solid fa-utensils"></i>
+                    </span>
+                    Main dishes
+                </span>
+                <span class="count">53</span>
+            </a>
+            <a href="#" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon orange">
+                        <i class="fa-solid fa-egg"></i>
+                    </span>
+                    Breakfast
+                </span>
+                <span class="count">18</span>
+            </a>
+            <a href="#" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon orange">
+                        <i class="fa-solid fa-cookie-bite"></i>
+                    </span>
+                    snacks
+                </span>
+                <span class="count">15</span>
+            </a>
+            <a href="#" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon orange">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </span>
+                    Beverages
+                </span>
+                <span class="count">6</span>
+            </a>
+        </div>
+        <hr class="divider"/>
+
+        <div class="menu-group">
+            <p class="group-title">Health & Diet</p>
+
+            <a href="" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon green">
+                        <i class="fa-solid fa-dumbbell"></i>
+                    </span>
+                    High protien
+                </span>
+                <span class="count">12</span>
+            </a>
+            <a href="" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon green">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </span>
+                    Diabetes friendly
+                </span>
+                <span class="count">8</span>
+            </a>
+            <a href="" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon green">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </span>
+                    Low calorie
+                </span>
+                <span class="count">11</span>
+            </a>
+            <a href="" class="group-item">
+                <span class="group-item-left">
+                    <span class="group-icon green">
+                        <i class="fa-solid fa-droplet-slash"></i>
+                    </span>
+                    Low sodium
+                </span>
+                <span class="count">7</span>
+            </a>
+        </div>
+        <hr class="divider"/>
+
+        <div class="overlay-auth">
+            <a href="#" class="btn-primary">Sign in</a>
+            <a href="#" class="btn-outline">Create account</a>
+        </div>
+        <hr class="divider" />
+        <div class="overlay-footer-links">
+           <a href="#">About CamEats</a>
+           <a href="#">Contact</a>
+           <a href="#">Privacy policy</a>
+        </div>
+           <p class="overlay-copyright">&COPY; 2025 CamEats</p>
+     </div>
+
+     <!-- BACKDROP -->
+      <div class="backdrop" id="backdrop"></div>
+
+
+      <!--  -->
+
     <header class="navbar">
         <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
             <span></span>
@@ -15,16 +156,327 @@
             <span></span>
         </button>
         <span class="logo">CamEats</span>
+        <a href="#" class="share-btn">
+            <i class="fa-solid fa-plus"></i>
+            <span class="share-btn-text">Share recipe</span>
+        </a>
         <div class="navbar-actions">
             <button class="icon-btn" id="searchBtn" aria-label="Search">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
             </button>
-            <button>
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-            </button> 
+            <button class="icon-btn" aria-label="Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                </svg>
+            </button>
         </div>
     </header>
 
+    <main>
+        <section class="hero">
+            <p class="hero-sub">Discover Cameroon's Cuisine</p>
+            <h1 class="hero-title">Authentic Recipes, <br /> rich heritage</h1>
+            <a href="#" class="hero-btn">Eplore now</a>
+        </section>
+        <div class="chips-wrapper">
+            <div class="chips">
+                <button class="chip active">All</button>
+                <button class="chip">Soups</button>
+                <button class="chip">Main Dishes</button>
+                <button class="chip">Breakfast</button>
+                <button class="chip">Snacks</button>
+                <button class="chip">Beverages</button>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>Latest Recipes</h2>
+                <a href="#">See All</a>
+            </div>
+            <div class="scroll-cards">
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=80" alt="Ndolé">
+                    </div>
+                    <div class="card-body">
+                        <h3>Ndole</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.8</span>
+                            <span class="time">45 min</span>
+                        </div>
+                        <span class="tag orange">Main dish</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=80"
+                            alt="Eru soup">
+                    </div>
+                    <div class="card-body">
+                        <h3>Eru soup</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.6</span>
+                            <span class="time">60 min</span>
+                        </div>
+                        <span class="tag orange">Soup</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&q=80"
+                            alt="Koki beans">
+                    </div>
+                    <div class="card-body">
+                        <h3>Koki beans</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.5</span>
+                            <span class="time">90 min</span>
+                        </div>
+                        <span class="tag green">High protein</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=400&q=80"
+                            alt="Achu soup">
+                    </div>
+                    <div class="card-body">
+                        <h3>Achu soup</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.9</span>
+                            <span class="time">75 min</span>
+                        </div>
+                        <span class="tag orange">Soup</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=400&q=80"
+                            alt="Achu soup">
+                    </div>
+                    <div class="card-body">
+                        <h3>sanga</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.8</span>
+                            <span class="time">45 min</span>
+                        </div>
+                        <span class="tag orange">Main dish</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- TRENDING -->
+
+        <section class="section">
+            <div class="section-header">
+                <h2>Trending this week</h2>
+                <a href="#">See all</a>
+            </div>
+            <div class="trending">
+                <article class="trending-item">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=200&q=80"
+                            alt="Achu soup">
+                    </div>
+                    <div class="trending-body">
+                        <h3>Achu soup</h3>
+                        <p>Soup . 75 min</p>
+                    </div>
+                    <div class="trending-right">
+                        <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.9</span>
+                        <span class="likes">345 likes</span>
+                    </div>
+                </article>
+                <article class="trending-item">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=80"
+                            alt="Bobolo and Mbongo">
+                    </div>
+                    <div class="trending-body">
+                        <h3>Bobolo and Mbongo</h3>
+                        <p>Main dish . 45 min</p>
+                    </div>
+                    <div class="trending-right">
+                        <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.8</span>
+                        <span class="likes">200 likes</span>
+                    </div>
+                </article>
+                <article class="trending-item">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=200&q=80" alt="Ndolé">
+                    </div>
+                    <div class="trending-body">
+                        <h3>Ndole</h3>
+                        <p>Main dish . 30 min</p>
+                    </div>
+                    <div class="trending-right">
+                        <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.9</span>
+                        <span class="likes">149 likes</span>
+                    </div>
+                </article>
+                <article class="trending-item">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=200&q=80" alt="Ndolé">
+                    </div>
+                    <div class="trending-body">
+                        <h3>Kati-kati</h3>
+                        <p>Soup . 75 min</p>
+                    </div>
+                    <div class="trending-right">
+                        <span class="rating"><i class="fa-solid fa-star-sharp"></i> 4.9</span>
+                        <span class="likes">100 likes</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- MORE RECIPES -->
+
+        <section class="section">
+            <h2>More recipes</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80"
+                            alt="Sanga" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Sanga (for Cameroon cuisine)</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.4</span>
+                            <span class="time">30 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=80"
+                            alt="Mbanga soup" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Mbanga soup</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.6</span>
+                            <span class="time">55 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&q=80"
+                            alt="Fufu corn" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Fufu corn</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+                            <span class="time">40 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=80"
+                            alt="Okok with crayfish" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Okok with crayfish</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.3</span>
+                            <span class="time">50 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=80" alt="Ndolé">
+                    </div>
+                    <div class="card-body">
+                        <h3>Ndole</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                            <span class="time">45 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=80"
+                            alt="Eru soup">
+                    </div>
+                    <div class="card-body">
+                        <h3>Eru soup</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.6</span>
+                            <span class="time">60 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&q=80"
+                            alt="Koki beans">
+                    </div>
+                    <div class="card-body">
+                        <h3>Koki beans</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+                            <span class="time">90 min</span>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=400&q=80"
+                            alt="Achu soup">
+                    </div>
+                    <div class="card-body">
+                        <h3>Achu soup</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                            <span class="time">75 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=400&q=80"
+                            alt="Achu soup">
+                    </div>
+                    <div class="card-body">
+                        <h3>sanga</h3>
+                        <div class="card-meta">
+                            <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                            <span class="time">45 min</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
     <script src="index.js"></script>
 </body>
+
 </html>
